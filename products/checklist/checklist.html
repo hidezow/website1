@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>繁盛店セルフ診断チェックリスト30｜飲食店経営のミカタ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic','Meiryo','IPAGothic',sans-serif;color:#3a2a20;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#ddd}
+.page{width:210mm;height:297mm;padding:14mm 15mm 12mm;background:#fff;position:relative;overflow:hidden;page-break-after:always;break-after:page;margin:0 auto}
+.page:last-child{page-break-after:auto;break-after:auto}
+@media screen{.page{margin:8mm auto;box-shadow:0 2px 10px rgba(0,0,0,.2)}}
+.cover{background:#fefae0;padding:22mm 20mm 16mm}
+.brand{display:inline-block;background:#a16a50;color:#fff;font-size:10pt;padding:2mm 4mm;border-radius:2mm;letter-spacing:.05em}
+.cover h1{font-size:30pt;line-height:1.35;margin:10mm 0 6mm;color:#a16a50}
+.cover h1 small{display:block;font-size:13pt;color:#3a2a20;font-weight:500}
+.cover h1 span{font-size:46pt;margin-left:2mm;color:#3a2a20}
+.lead{font-size:11pt;line-height:1.9;margin:0 0 8mm}
+.howto{background:#fff;border:0.6mm solid #a16a50;border-radius:3mm;padding:5mm 7mm}
+.howto h3{margin:0 0 2mm;color:#a16a50;font-size:13pt}
+.howto ol{margin:0;padding-left:5mm;font-size:10.5pt;line-height:1.85}
+.areas-list{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm;margin:9mm 0}
+.areas-list div{background:#a16a50;color:#fff;border-radius:3mm;padding:4mm 2mm;text-align:center;font-weight:700;font-size:11pt;line-height:1.4}
+.areas-list b{display:block;font-size:16pt;color:#fefae0}
+.areas-list small{display:block;font-weight:400;font-size:8pt;margin-top:1mm}
+.note{font-size:8.5pt;color:#7a6a60;line-height:1.7;position:absolute;bottom:14mm;left:20mm;right:20mm}
+.area{margin-bottom:6mm}
+.area-head{display:flex;align-items:center;gap:3mm;border-bottom:0.8mm solid #a16a50;padding-bottom:1.5mm;margin-bottom:1mm}
+.area-no{background:#a16a50;color:#fff;font-weight:700;font-size:12pt;width:10mm;height:10mm;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.area-head h2{margin:0;font-size:16pt;color:#a16a50}
+.area-sub{font-size:9pt;color:#7a6a60}
+.area-score{margin-left:auto;font-size:10pt;background:#fefae0;border:0.4mm solid #a16a50;border-radius:2mm;padding:1mm 3mm}
+.items{list-style:none;margin:0;padding:0}
+.item{display:flex;gap:3mm;padding:2.3mm 0;border-bottom:0.3mm dashed #d8c3b5;align-items:flex-start}
+.num{flex:0 0 9mm;font-weight:700;color:#a16a50;font-size:10pt;padding-top:.3mm}
+.body{flex:1}
+.q{margin:0;font-size:10.3pt;line-height:1.55;font-weight:500}
+.hint{margin:1mm 0 0;font-size:8.6pt;line-height:1.5;color:#5a4a40}
+.hint span{display:inline-block;background:#fefae0;color:#a16a50;border:0.3mm solid #a16a50;font-weight:700;font-size:7.5pt;padding:0 1.5mm;border-radius:1mm;margin-right:1.5mm}
+.yn{flex:0 0 31mm;font-size:9pt;display:flex;align-items:center;gap:1mm;padding-top:.5mm;white-space:nowrap}
+.box{display:inline-block;width:4mm;height:4mm;border:0.4mm solid #a16a50;border-radius:.6mm;margin-left:2mm}
+.sec{font-size:17pt;color:#a16a50;border-left:2.2mm solid #a16a50;padding-left:3mm;margin:0 0 5mm}
+.tally table,.plan table{width:100%;border-collapse:collapse;font-size:10pt}
+.tally th,.tally td,.plan th,.plan td{border:0.3mm solid #c9a38f;padding:2.5mm;text-align:center}
+.tally th,.plan th{background:#a16a50;color:#fff;font-weight:500}
+.tally td{height:12mm;background:#fff}
+.tally td.total{background:#fefae0;font-weight:700}
+.small{font-size:9pt;color:#5a4a40}
+.intro{font-size:10.5pt;line-height:1.85;margin:0 0 6mm}
+.level{border-radius:3mm;padding:4mm 6mm;margin-bottom:4mm;border:0.5mm solid #a16a50;background:#fff}
+.level[l1]{background:#fefae0}
+.lv-head{display:flex;align-items:center;gap:4mm;margin-bottom:1.5mm}
+.pts{background:#a16a50;color:#fff;font-weight:700;font-size:13pt;padding:1mm 4mm;border-radius:2mm;white-space:nowrap}
+.pts::after{content:'点';font-size:9pt;margin-left:1mm}
+.level h3{margin:0;font-size:13pt}
+.level p{margin:0;font-size:10pt;line-height:1.8}
+.plan{margin-top:6mm}.plan h3{color:#a16a50;font-size:12pt;margin:0 0 2mm}
+.plan td{height:11mm}
+.product{border:0.6mm solid #a16a50;border-radius:3mm;padding:5mm 7mm;margin-bottom:6mm;background:#fff}
+.p-tag{display:inline-block;background:#fefae0;color:#a16a50;font-size:9pt;font-weight:700;padding:1mm 3mm;border-radius:1.5mm;margin-bottom:2mm}
+.product h3{margin:0 0 2mm;font-size:15pt;display:flex;justify-content:space-between;align-items:baseline}
+.price{font-size:13pt;color:#a16a50}
+.product p{margin:0;font-size:10pt;line-height:1.8}
+.product p.rel{font-size:8.5pt;color:#7a6a60;margin-top:2mm}
+.where{font-size:10.5pt;line-height:1.8;text-align:center;background:#fefae0;border-radius:3mm;padding:5mm}
+.foot{position:absolute;bottom:12mm;left:15mm;right:15mm;font-size:8pt;color:#7a6a60;text-align:center;border-top:0.3mm solid #d8c3b5;padding-top:2mm}
+</style></head><body>
+<div class="page cover">
+<div class=brand>飲食店経営のミカタ　無料チェックリスト</div>
+<h1><small>飲食店オーナーのための</small>繁盛店セルフ診断<br>チェックリスト<span>30</span></h1>
+<p class=lead>集客・店頭・接客・リピート・数字管理の5つの分野を、各6項目・合計30項目でふり返ります。<br>今のお店の「できていること」と「次に手をつけること」を見つけるためのシートです。</p>
+<div class=howto><h3>使い方</h3><ol>
+<li>各項目を読み、<b>今の状態</b>で「はい」「いいえ」に印をつけます。迷ったら「いいえ」にしておきましょう。</li>
+<li>「いいえ」の項目は、下にある<b>「Noなら」</b>のヒントを参考に、できそうなものから取り組みます。</li>
+<li>分野ごとに「はい」の数を数え、「数字管理」のあとにある<b>集計表</b>に書き込みます。</li>
+<li>1〜3か月後にもう一度チェックすると、変化がわかります。印刷してお使いいただくのがおすすめです。</li>
+</ol></div>
+<div class=areas-list><div><b>01</b>集客<small>お店を知ってもらう</small></div><div><b>02</b>店頭・第一印象<small>入りやすさをつくる</small></div><div><b>03</b>接客<small>また会いたい人になる</small></div><div><b>04</b>リピート<small>2回目につなげる</small></div><div><b>05</b>数字管理<small>続けられるお店にする</small></div></div>
+<p class=note>このチェックリストは、個人経営の飲食店で一般的に大切とされる基本項目をまとめたものです。業態やお店の方針によって当てはまらない項目は、飛ばしていただいて構いません。</p>
+</div><div class=page><section class=area><div class=area-head><span class=area-no>01</span><h2>集客</h2><span class=area-sub>お店を知ってもらう</span><span class=area-score>はい　　／6</span></div><ol class=items><li class=item><div class=num>1-1</div><div class=body><p class=q>Googleマップ（Googleビジネスプロフィール）の営業時間・定休日・電話番号が、今の情報と一致している</p><p class=hint><span>Noなら</span>今日中にスマホで確認・修正を。臨時休業や時短営業もその都度反映します。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>1-2</div><div class=body><p class=q>Googleマップや自店のSNSに、外観・店内・料理の写真が合わせて10枚以上載っている</p><p class=hint><span>Noなら</span>明るい時間に外観と看板メニューを撮影し、まず5枚追加しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>1-3</div><div class=body><p class=q>「どんな人に・どんな場面で来てほしいか」を一文で言える</p><p class=hint><span>Noなら</span>「誰が・いつ・何のために」来る店かを書き出し、発信やメニューの軸にします。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>1-4</div><div class=body><p class=q>この1か月以内に、SNSかGoogleの投稿を1回以上更新した</p><p class=hint><span>Noなら</span>週1回、「今日のおすすめ1品」の写真と一言だけでも続けましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>1-5</div><div class=body><p class=q>新規のお客さまに「何でお店を知ったか」を聞き、記録している</p><p class=hint><span>Noなら</span>会計時に一言たずね、紙に正の字でメモ。効いている集客経路がわかります。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>1-6</div><div class=body><p class=q>近隣の会社・お店・住民に、お店を知らせる取り組み（ショップカード設置・チラシなど）をしている</p><p class=hint><span>Noなら</span>近くの商店や事業所に、ショップカードを置いてもらえないか相談してみましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li></ol></section><section class=area><div class=area-head><span class=area-no>02</span><h2>店頭・第一印象</h2><span class=area-sub>入りやすさをつくる</span><span class=area-score>はい　　／6</span></div><ol class=items><li class=item><div class=num>2-1</div><div class=body><p class=q>店の前を通る人が、数秒で「何の店か・いくらくらいか」をつかめる看板やメニュー表示がある</p><p class=hint><span>Noなら</span>代表メニュー1つと価格を、遠くから読める大きさで店頭に出しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>2-2</div><div class=body><p class=q>入口まわり（ドア・ガラス・足元・植栽）を毎日掃除している</p><p class=hint><span>Noなら</span>開店前の作業リストに「入口清掃」を入れ、担当を決めます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>2-3</div><div class=body><p class=q>営業中かどうかが、外から一目でわかる（のれん・照明・OPEN表示など）</p><p class=hint><span>Noなら</span>営業中の合図を1つ決め、開店と同時に出す習慣にします。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>2-4</div><div class=body><p class=q>客の立場で入口から入り、照明・音・におい・席までの動線を最近確かめた</p><p class=hint><span>Noなら</span>閉店後に一度、お客さまの目線の高さで店内を歩いてみましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>2-5</div><div class=body><p class=q>トイレが清潔で、紙・石けん・タオルなどが切れていない</p><p class=hint><span>Noなら</span>1日の点検時刻を決め、チェック表をトイレ内の見えない位置に貼ります。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>2-6</div><div class=body><p class=q>お客さまが入ってきたとき、スタッフがすぐに気づいて声をかけられる</p><p class=hint><span>Noなら</span>ピーク時でも入口が見える位置に立つ担当を決めておきましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li></ol></section></div><div class=page><section class=area><div class=area-head><span class=area-no>03</span><h2>接客</h2><span class=area-sub>また会いたい人になる</span><span class=area-score>はい　　／6</span></div><ol class=items><li class=item><div class=num>3-1</div><div class=body><p class=q>来店時・退店時のあいさつを、全スタッフが相手の顔を見て言えている</p><p class=hint><span>Noなら</span>まず自分から。朝礼で「目を見てあいさつ」を1つだけ確認します。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>3-2</div><div class=body><p class=q>「おすすめは？」と聞かれたら、全スタッフが理由つきで答えられる</p><p class=hint><span>Noなら</span>おすすめ3品と一言説明を紙にまとめ、全員で共有しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>3-3</div><div class=body><p class=q>料理の提供が遅れそうなとき、お客さまに先に一声かけている</p><p class=hint><span>Noなら</span>「あと5分ほどお待ちください」など、声かけの言い方を決めておきます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>3-4</div><div class=body><p class=q>アレルギーや苦手な食材について聞かれたとき、確認して正確に答える手順がある</p><p class=hint><span>Noなら</span>主なメニューの使用食材一覧を作り、分からないときは「確認します」を徹底します。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>3-5</div><div class=body><p class=q>常連のお客さまの名前や好みを、スタッフ同士で共有している</p><p class=hint><span>Noなら</span>ノートやメモに「名前・好み・前回の会話」を一行ずつ残しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>3-6</div><div class=body><p class=q>ご意見やご要望をいただいたとき、記録して全員で共有する仕組みがある</p><p class=hint><span>Noなら</span>日付・内容・対応を書く「お客さまの声ノート」を1冊用意します。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li></ol></section><section class=area><div class=area-head><span class=area-no>04</span><h2>リピート</h2><span class=area-sub>2回目につなげる</span><span class=area-score>はい　　／6</span></div><ol class=items><li class=item><div class=num>4-1</div><div class=body><p class=q>初めてのお客さまに、次の来店のきっかけ（ショップカード・次回特典など）を渡している</p><p class=hint><span>Noなら</span>会計時に渡すものを1つ決めます。特典は原価と手間を考えて無理のない範囲で。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>4-2</div><div class=body><p class=q>お客さまとつながる手段（LINE公式アカウント・会員カードなど）がある</p><p class=hint><span>Noなら</span>まずは1つだけ。登録のお願いを会計時の一言に組み込みます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>4-3</div><div class=body><p class=q>つながっているお客さまに、月1回以上なにかしらの情報を届けている</p><p class=hint><span>Noなら</span>新メニュー・季節の食材・営業日のお知らせなど、配信の予定を先に決めましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>4-4</div><div class=body><p class=q>季節や月替わりのメニューなど、「また来る理由」を定期的に用意している</p><p class=hint><span>Noなら</span>既存メニューのアレンジでも十分。月1品の限定から始めます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>4-5</div><div class=body><p class=q>Googleなどの口コミに返信している</p><p class=hint><span>Noなら</span>良い口コミにはお礼を、厳しい口コミには事実を確かめて改善を短く返信します。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>4-6</div><div class=body><p class=q>常連のお客さまがおおよそ何人いるか、把握している</p><p class=hint><span>Noなら</span>LINE登録数や会員カードの枚数など、数えられるものから記録しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li></ol></section></div><div class=page><section class=area><div class=area-head><span class=area-no>05</span><h2>数字管理</h2><span class=area-sub>続けられるお店にする</span><span class=area-score>はい　　／6</span></div><ol class=items><li class=item><div class=num>5-1</div><div class=body><p class=q>よく出るメニューについて、1品ごとの原価率を把握している</p><p class=hint><span>Noなら</span>売上上位5品だけでも、食材と使用量から原価を計算してみましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>5-2</div><div class=body><p class=q>毎月の「食材費＋人件費」が売上の何%か（FLコスト比率）を計算している</p><p class=hint><span>Noなら</span>月末に売上・仕入・人件費の3つの数字を1枚にまとめるところから。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>5-3</div><div class=body><p class=q>毎日の売上・客数・客単価を記録している</p><p class=hint><span>Noなら</span>レジの日計を写真に撮るだけでも記録になります。週1回まとめて転記を。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>5-4</div><div class=body><p class=q>メニューごとの販売数を、月単位で把握している</p><p class=hint><span>Noなら</span>レジの集計機能を確認するか、よく出る10品だけ正の字で数えます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>5-5</div><div class=body><p class=q>仕入れ値が上がったときに、売価を見直すルールやタイミングを決めている</p><p class=hint><span>Noなら</span>「原価率が目標を超えたら見直す」など、判断の基準を先に決めておきます。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li><li class=item><div class=num>5-6</div><div class=body><p class=q>毎月の損益（売上から経費を引いて残る金額）を、翌月中に確認している</p><p class=hint><span>Noなら</span>通帳と領収書から、まずは大まかな金額で構いません。税理士がいれば月次の報告を依頼しましょう。</p></div><div class=yn><span class=box></span>はい<span class=box></span>いいえ</div></li></ol></section>
+<section class=tally><h2 class=sec>集計表</h2>
+<table><tr><th>分野</th><th>集客</th><th>店頭・第一印象</th><th>接客</th><th>リピート</th><th>数字管理</th><th>合計</th></tr>
+<tr><td>「はい」の数</td><td>　／6</td><td>　／6</td><td>　／6</td><td>　／6</td><td>　／6</td><td class=total>　　／30</td></tr></table>
+<p class=small>点数がいちばん低い分野が、いま手をつけると変化が出やすい分野です。</p></section></div><div class=page>
+<h2 class=sec>診断結果の見方</h2>
+<p class=intro>「はい」の合計数で、今のお店の状態を3段階で見てみましょう。点数はお店の良し悪しを決めるものではなく、取り組む順番を決めるための目安です。</p>
+<div class=level l1><div class=lv-head><span class=pts>25〜30</span><h3>土台ができている段階</h3></div>
+<p>基本はしっかり押さえられています。残った「いいえ」をひとつずつ解消しつつ、点数の高い分野をお店の強みとして伸ばしていきましょう。数字管理が満点でなければ、まずはそこから。根拠のある判断ができると、次の一手が選びやすくなります。</p></div>
+<div class=level l2><div class=lv-head><span class=pts>15〜24</span><h3>伸びしろが大きい段階</h3></div>
+<p>できていることと、手が回っていないことがはっきり分かれている状態です。集計表で点数がいちばん低い分野を選び、その分野の「いいえ」から1か月に2〜3項目を目安に取り組みましょう。一度に全部やろうとしないことが、続けるコツです。</p></div>
+<div class=level l3><div class=lv-head><span class=pts>0〜14</span><h3>まず基本を整える段階</h3></div>
+<p>毎日の営業で手いっぱいなのは、多くの個人店に共通する悩みです。各分野から「いちばん簡単にできそうな1項目」を選び、合計5項目を1か月で試してみてください。Googleマップの情報修正や入口の掃除など、お金をかけずにすぐできる項目から始めるのがおすすめです。</p></div>
+<div class=plan><h3>私のアクションプラン</h3>
+<table><tr><th style="width:20%">項目番号</th><th style="width:52%">やること</th><th style="width:18%">いつまでに</th><th style="width:10%">済</th></tr>
+<tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table></div>
+</div><div class=page>
+<h2 class=sec>次の一歩</h2>
+<p class=intro>チェックリストで見つかった「いいえ」に取り組むとき、手間を少し減らせる道具を「飲食店経営のミカタ」で用意しています。必要だと感じたものだけ、ご検討ください。もちろん、このチェックリストだけでも十分に改善は始められます。</p>
+<div class=product><div class=p-tag>集客・店頭・接客・リピートで「いいえ」が多かった方へ</div>
+<h3>飲食店の販促テンプレート集 56<span class=price>¥1,980</span></h3>
+<p>店頭看板・POPのキャッチコピー、LINE配信文12か月分、サンキューレター、Googleの投稿文と口コミ返信、Instagramのキャプション、スタッフ用トークスクリプトなど、【店名】などを書き換えて使える文例を収録したPDFです（全56本）。「何を書けばいいか分からない」時間を減らしたい方に向いています。</p>
+<p class=rel>関連する項目：1-4・2-1・3-2・4-1〜4-3・4-5</p></div>
+<div class=product><div class=p-tag>数字管理で「いいえ」が多かった方へ</div>
+<h3>原価計算＆メニュー分析シート<span class=price>¥2,480</span></h3>
+<p>食材の仕入価格と使用量を入れると、メニューごとの原価・原価率・目標原価率から逆算した売価の目安を計算するExcel／Googleスプレッドシート用のシートです。販売数からメニューを4つに分類する分析や、月ごとの原価率・FLコスト比率の推移グラフもついています。マクロは使っていません。</p>
+<p class=rel>関連する項目：5-1・5-2・5-4・5-5</p></div>
+<p class=where>どちらも「飲食店経営のミカタ」のサイト・noteで販売しています。<br>ほかにも、集客・リピート・売上アップの記事を無料で公開しています。</p>
+<div class=foot>© 飲食店経営のミカタ　｜　このチェックリストは、ご自身のお店での利用や、スタッフとの共有に自由にお使いください。</div>
+</div>
+</body></html>

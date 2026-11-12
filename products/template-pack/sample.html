@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【無料サンプル】飲食店の販促テンプレート集 56｜飲食店経営のミカタ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 18mm; }
+:root { --primary:#a16a50; --primary-dark:#7d4f3a; --cream:#fefae0; --ink:#3a2e28; --muted:#7a6a60; --line:#e6d8c8; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; }
+body { font-family:'Noto Sans JP','IPAGothic','IPAexGothic','Hiragino Sans','Yu Gothic',sans-serif; color:var(--ink); font-size:10pt; line-height:1.75; background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { max-width:174mm; margin:0 auto; }
+@media screen { .chapter { margin-top:40px; } body { background:#f3ede4; } .sheet { background:#fff; padding:18mm; margin:24px auto; box-shadow:0 2px 12px rgba(0,0,0,.08); max-width:210mm; } }
+h1,h2,h3 { line-height:1.4; margin:0; }
+.chapter { break-before: page; page-break-before: always; }
+.cover { height:255mm; display:flex; flex-direction:column; justify-content:space-between; background:var(--cream); border:2px solid var(--primary); border-radius:6px; padding:22mm 16mm; position:relative; }
+@media screen { .cover { height:auto; min-height:240mm; } }
+.cover .badge { display:inline-block; background:var(--primary); color:#fff; font-weight:700; font-size:10pt; padding:3px 12px; border-radius:20px; letter-spacing:.08em; }
+.cover h1 { font-size:30pt; color:var(--primary-dark); margin-top:14mm; letter-spacing:.02em; }
+.cover h1 .num { font-size:54pt; color:var(--primary); display:block; line-height:1.1; margin-top:4mm; }
+.cover .sub { font-size:14pt; margin-top:8mm; color:var(--ink); border-left:5px solid var(--primary); padding-left:10px; }
+.cover .points { margin-top:12mm; display:flex; flex-wrap:wrap; gap:6px; }
+.cover .points span { background:#fff; border:1px solid var(--primary); color:var(--primary-dark); border-radius:4px; padding:3px 9px; font-size:9.5pt; }
+.cover .pub { text-align:right; font-weight:700; color:var(--primary-dark); font-size:13pt; border-top:1px solid var(--primary); padding-top:6mm; }
+.cover .pub small { display:block; font-weight:400; font-size:9pt; color:var(--muted); }
+.chap-head { background:var(--primary); color:#fff; padding:9px 14px; border-radius:4px; margin-bottom:10px; }
+.chap-head .label { font-size:9pt; letter-spacing:.15em; opacity:.9; }
+.chap-head h2 { font-size:17pt; }
+.lead { background:var(--cream); border-left:4px solid var(--primary); padding:9px 13px; margin:0 0 14px; font-size:9.6pt; }
+.toc ol { list-style:none; padding:0; margin:8px 0 0; }
+.toc li { display:flex; align-items:baseline; border-bottom:1px dotted var(--line); padding:7px 2px; font-size:10.5pt; }
+.toc li .ch { color:var(--primary); font-weight:700; width:4.5em; flex:none; }
+.toc li .t { flex:1; }
+.toc li .r { color:var(--muted); font-size:9pt; flex:none; }
+.tpl { border:1px solid var(--line); border-radius:6px; margin:0 0 12px; break-inside:avoid; page-break-inside:avoid; overflow:hidden; }
+.tpl.long { break-inside:auto; page-break-inside:auto; }
+.tpl-h { display:flex; align-items:center; gap:8px; background:var(--cream); padding:6px 10px; border-bottom:1px solid var(--line); }
+.tpl-h .no { background:var(--primary); color:#fff; font-weight:700; font-size:9pt; border-radius:3px; padding:1px 7px; flex:none; }
+.tpl-h h3 { font-size:11pt; color:var(--primary-dark); }
+.tpl-b { padding:8px 11px 10px; }
+.row { display:flex; gap:8px; margin-bottom:5px; font-size:9.2pt; }
+.row .k { flex:none; font-weight:700; color:var(--primary); width:5.6em; }
+.copy { white-space:pre-wrap; background:#fff; border:1px dashed var(--primary); border-radius:4px; padding:8px 11px; font-size:9.8pt; line-height:1.8; margin:4px 0 6px; }
+.pop .copy { font-size:12pt; font-weight:700; text-align:center; line-height:1.7; background:#fffdf3; }
+.tags { font-size:9pt; color:var(--primary-dark); background:#fbf5ea; border-radius:4px; padding:4px 9px; margin-bottom:6px; }
+.note { font-size:9pt; color:var(--muted); position:relative; padding-left:1.4em; }
+.note::before { content:'▶'; position:absolute; left:0; color:var(--primary); font-size:8pt; top:1px; }
+.ph { background:#f5e3d6; color:#7d4f3a; border-radius:2px; padding:0 1px; font-weight:500; }
+.pop .copy .ph { font-weight:700; }
+h4 { font-size:11pt; color:var(--primary-dark); border-bottom:2px solid var(--primary); padding-bottom:3px; margin:16px 0 8px; }
+p { margin:0 0 8px; }
+ul.check { padding-left:1.3em; margin:0 0 10px; }
+ul.check li { margin-bottom:3px; }
+table.plan { width:100%; border-collapse:collapse; font-size:9pt; margin-bottom:10px; }
+table.plan th, table.plan td { border:1px solid var(--line); padding:4px 7px; vertical-align:top; text-align:left; }
+table.plan th { background:var(--primary); color:#fff; font-weight:700; }
+table.plan td.d { width:4.2em; font-weight:700; color:var(--primary-dark); background:var(--cream); white-space:nowrap; }
+table.plan td.ref { width:7.5em; color:var(--muted); white-space:nowrap; }
+table.plan tr { break-inside:avoid; page-break-inside:avoid; }
+.legal { font-size:8.5pt; color:var(--muted); border-top:1px solid var(--line); margin-top:16px; padding-top:8px; }
+.howto { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:6px 0 12px; }
+.howto div { background:#fff; border:1px solid var(--line); border-left:4px solid var(--primary); border-radius:4px; padding:7px 10px; font-size:9.3pt; }
+.howto b { color:var(--primary-dark); display:block; }
+.sample-banner { background:var(--primary); color:#fff; text-align:center; padding:10px; border-radius:4px; font-weight:700; margin-bottom:12px; }
+.cta { background:var(--cream); border:2px solid var(--primary); border-radius:6px; padding:14px 16px; text-align:center; margin-top:14px; }
+.cta .price { font-size:20pt; font-weight:700; color:var(--primary-dark); }
+.toc li.locked .t { color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="sheet">
+<section class="cover">
+  <div>
+    <span class="badge">無料サンプル版</span>
+    <h1>飲食店の<br>販促テンプレート集<span class="num">56</span></h1>
+    <p class="sub">コピペで使える、小さなお店の集客・リピート文例</p>
+    <div class="points"><span>店頭看板・POP</span><span>LINE配信 12ヶ月</span><span>サンキューレター</span><span>アンケート</span><span>Googleマップ・口コミ返信</span><span>Instagram</span><span>プレスリリース</span><span>接客トーク</span><span>30日プラン</span></div>
+  </div>
+  <div class="pub">飲食店経営のミカタ<small>収録テンプレート 56本 ／ 【】部分を書き換えるだけ</small></div>
+</section>
+<section class="chapter toc">
+  <div class="chap-head"><div class="label">CONTENTS</div><h2>目次</h2></div>
+  <ol><li><span class="ch">はじめに</span><span class="t">はじめに・このテンプレート集の使い方</span><span class="r"></span></li>
+<li><span class="ch">第1章</span><span class="t">A型看板・店頭POPのキャッチコピー</span><span class="r">No.01〜10（10本）</span></li>
+<li><span class="ch">第2章</span><span class="t">LINE公式アカウント配信文 12ヶ月分</span><span class="r">No.11〜24（14本）</span></li>
+<li class="locked"><span class="ch">第3章</span><span class="t">サンキューレター・DM文例</span><span class="r">No.25〜30（6本）</span></li>
+<li class="locked"><span class="ch">第4章</span><span class="t">お客様アンケート雛形</span><span class="r">No.31〜32（2本）</span></li>
+<li><span class="ch">第5章</span><span class="t">Googleビジネスプロフィール投稿文・口コミ返信</span><span class="r">No.33〜44（12本）</span></li>
+<li class="locked"><span class="ch">第6章</span><span class="t">Instagram投稿キャプション</span><span class="r">No.45〜50（6本）</span></li>
+<li class="locked"><span class="ch">第7章</span><span class="t">プレスリリース雛形・送付メール</span><span class="r">No.51〜52（2本）</span></li>
+<li class="locked"><span class="ch">第8章</span><span class="t">スタッフ用トークスクリプト</span><span class="r">No.53〜56（4本）</span></li>
+<li><span class="ch">付録</span><span class="t">使う順番の30日プラン</span><span class="r"></span></li></ol>
+  <p style="margin-top:14px;font-size:9.5pt;color:var(--muted)">収録テンプレート：全56本（看板・POP 10／LINE配信 14／手紙・DM 6／アンケート 2／Google 12／Instagram 6／プレスリリース 2／トークスクリプト 4）</p>
+</section>
+<section class="chapter" id="samples">
+  <div class="sample-banner">ここから無料サンプル（全56本のうち3本を公開しています）</div>
+  <p style="font-size:9pt;color:var(--muted);margin:10px 0 4px">第1章　A型看板・店頭POPのキャッチコピーより</p><article class="tpl pop">
+  <div class="tpl-h"><span class="no">No.01</span><h3>初めての方の不安をほどく</h3></div>
+  <div class="tpl-b">
+    <div class="row"><span class="k">使うシーン</span><span>お店の前で迷っている人が多い／入口が見えにくい</span></div>
+    <div class="row"><span class="k">コピー</span></div>
+    <div class="copy">おひとり様、大歓迎です。
+カウンター席あります。
+――<span class="ph">【店名】</span></div>
+    
+    <div class="note"><b>ひとこと解説：</b>入りにくさの正体は「一人で浮かないか」「高くないか」という不安です。不安をひとつ消すだけで、扉を開けてもらいやすくなります。</div>
+  </div>
+</article>
+<p style="font-size:9pt;color:var(--muted);margin:10px 0 4px">第2章　LINE公式アカウント配信文 12ヶ月分より</p><article class="tpl line">
+  <div class="tpl-h"><span class="no">No.21</span><h3>11月：忘年会の早期ご予約</h3></div>
+  <div class="tpl-b">
+    <div class="row"><span class="k">使うシーン</span><span>11月上旬</span></div>
+    <div class="row"><span class="k">文例</span></div>
+    <div class="copy"><span class="ph">【店名】</span>です。
+今年も忘年会のご予約受付を始めました。
+
+<span class="ph">【コース名】</span><span class="ph">【価格】</span>円（<span class="ph">【品数】</span>品・飲み放題<span class="ph">【時間】</span>）
+<span class="ph">【日付】</span>までにご予約いただいた方には<span class="ph">【特典内容】</span>をご用意しています。
+
+12月の金曜・土曜は例年早く埋まりやすいため、日程が決まりそうな方はお早めにどうぞ。
+ご予約・ご相談：<span class="ph">【電話番号】</span></div>
+    
+    <div class="note"><b>ひとこと解説：</b>幹事さんは「早く決めたい」人です。早期予約の特典は、幹事さんが社内で提案しやすい理由になります。</div>
+  </div>
+</article>
+<p style="font-size:9pt;color:var(--muted);margin:10px 0 4px">第5章　Googleビジネスプロフィール投稿文・口コミ返信より</p><article class="tpl google">
+  <div class="tpl-h"><span class="no">No.42</span><h3>口コミ返信：低評価（提供が遅かった）</h3></div>
+  <div class="tpl-b">
+    <div class="row"><span class="k">使うシーン</span><span>星1〜2・待ち時間への不満</span></div>
+    <div class="row"><span class="k">文例</span></div>
+    <div class="copy"><span class="ph">【お客様名】</span>様
+このたびはご来店いただき、またご意見をお寄せいただき、ありがとうございます。
+お料理のご提供に時間がかかり、ご不便をおかけしたこと、心よりお詫び申し上げます。
+当日の状況を確認したところ、<span class="ph">【確認できた事実（例：ご注文が重なり、厨房の手が足りていませんでした）】</span>。
+現在は<span class="ph">【改善策（例：混雑時は注文時におおよその待ち時間をお伝えするようにしました）】</span>。
+もし機会がございましたら、改めてお越しいただけましたら幸いです。
+<span class="ph">【店名】</span>　<span class="ph">【店主名】</span></div>
+    
+    <div class="note"><b>ひとこと解説：</b>謝意→事実確認→改善→再来店のお願い、の順で書きます。言い訳に聞こえないよう、事実は短く、改善策は具体的に書きましょう。</div>
+  </div>
+</article>
+  <div class="cta">
+    <p style="margin:0 0 4px">製品版では、看板・POP、LINE配信12ヶ月分、サンキューレター、アンケート、<br>Googleマップ投稿と口コミ返信、Instagram、プレスリリース、接客トーク、30日プランまで収録しています。</p>
+    <div class="price">全56本収録　¥1,980（税込）</div>
+    <p style="margin:4px 0 0;font-size:9pt;color:var(--muted)">PDF版・note にて販売中</p>
+  </div>
+  <p class="legal">発行：飲食店経営のミカタ　本サンプルの文例は、店舗での利用を目的に自由にお使いいただけます。</p>
+</section>
+</div>
+</body>
+</html>

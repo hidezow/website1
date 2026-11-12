@@ -1,0 +1,6 @@
+# 有料商品の本体は公開リポジトリに置かない(ops/RULES.md B-5)
+products/template-pack/template-pack.html
+products/template-pack/template-pack.pdf
+products/cost-sheet/*.xlsx
+products/**/_*
+node_modules/
