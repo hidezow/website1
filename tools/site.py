@@ -22,6 +22,7 @@ ARTICLES = {
     "article-sales-2": ("sales", "genkaSheet"),
     "article-sales-3": ("sales", "genkaSheet"),
     "article-sales-4": ("sales", "genkaSheet"),
+    "article-sales-5": ("sales", "genkaSheet"),
     "article-marketing-1": ("marketing", "templatePack"),
     "article-marketing-2": ("marketing", "templatePack"),
     "article-marketing-3": ("marketing", "templatePack"),
