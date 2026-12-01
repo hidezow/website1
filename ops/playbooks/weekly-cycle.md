@@ -20,6 +20,7 @@
 1. **編集部**:`CONTENT_PLAN.md` の未着手の上から2本を執筆する。
    - 既存記事 `article-sales-1.html` と同じHTML構造で作る。ファイル名は `article-<カテゴリ>-<連番>.html`。
    - `RULES.md` C章(構成・誠実さ・公開前チェック)を守る。体験談は書かない(B-1, B-2)。
+   - CONTENT_PLAN で「実体験あり」の行は、スキル `.claude/skills/owner-story-article/SKILL.md` の手順で書く。**公開せず** `claude/` ブランチに置き、オーナーに確認リストとプレビューを送る。
 2. **クリエイティブ部**:記事ごとにアイキャッチを Higgsfield `generate_image`(model `gpt_image_2_6`, 16:9, 文字なし)で1枚生成し、`assets/img/<カテゴリ>-<連番>.jpg`(幅1600px以内, JPEG品質80)で保存する。上限は20クレジット/サイクル(D-3)。
 3. 新記事を `tools/site.py` の `ARTICLES` に追加し、トップ(`index.html`)の新着とカテゴリーページにカードを追加してから `python3 tools/site.py` を実行する。
 4. **広報部**:新記事ごとに Instagram/X 用の投稿案(本文・ハッシュタグ)を `ops/sns/YYYY-MM-DD.md` に書く。
@@ -43,3 +44,4 @@
 - 2026-11-12 初版
 - 2026-11-27 本番(main)への自動公開に変更
 - 2026-12-01 検証を `tools/verify.py` に機械化(verification-before-completion)
+- 2026-12-01 実体験記事の手順をスキル owner-story-article に分離
