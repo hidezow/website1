@@ -38,7 +38,8 @@
       wire(el, p && p.url, 'begin_checkout', { item_id: el.getAttribute('data-buy'), value: p && p.price, currency: 'JPY' });
     });
     document.querySelectorAll('[data-line]').forEach(function (el) {
-      wire(el, c.lineUrl, 'line_click');
+      if (c.lineUrl) { wire(el, c.lineUrl, 'line_click'); }
+      else { el.style.display = 'none'; }  // 未設定なら出さない(無料特典が「準備中」に見えないように)
     });
     document.querySelectorAll('[data-contact]').forEach(function (el) {
       if (c.contactUrl) { el.href = c.contactUrl; el.target = '_blank'; el.rel = 'noopener'; }
