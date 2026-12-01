@@ -169,7 +169,8 @@ def article(slug, text):
 
 def sitemap():
     today = datetime.date.today().isoformat()
-    pages = sorted(p.name for p in ROOT.glob("*.html") if p.name not in ("404.html",))
+    pages = sorted(p.name for p in ROOT.glob("*.html")
+                   if p.name != "404.html" and 'name="robots" content="noindex"' not in p.read_text(encoding="utf-8"))
     urls = "\n".join(
         f"  <url><loc>{BASE_URL}{'' if n == 'index.html' else n}</loc><lastmod>{today}</lastmod></url>" for n in pages)
     (ROOT / "sitemap.xml").write_text(
