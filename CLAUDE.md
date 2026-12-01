@@ -14,6 +14,7 @@
 - `ops/ORG.md` 仮想の部署と社員・決裁ルール / `ops/STRATEGY.md` 事業戦略 / `ops/CONTENT_PLAN.md` 記事企画台帳
 - `site-config.js` 販売URL・LINE・GA4の設定(オーナーが編集) / `shop.js` ボタンの配線と計測
 - `tools/site.py` 全ページのナビ・フッター・CTA・sitemap を一括適用(冪等)。HTMLを足したら必ず実行
+- `tools/verify.py` 公開前の最終チェック。main に公開する前に必ず実行し、「結果: OK」以外なら公開しない
 - `assets/img/` Higgsfield生成画像 / `assets/downloads/` 無料配布物
 - `products/` 商品の作業場所。**有料ファイル本体は .gitignore で除外**(公開リポジトリのため)
 
