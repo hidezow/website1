@@ -11,6 +11,7 @@
 5. 定例作業なら `ops/playbooks/weekly-cycle.md` の手順どおりに進める
 
 ## 構成
+- `ops/INTEGRATION.md` 飯テロAI(Instagram)・Muse との連携ルール。オーナーの窓口はこのセッション
 - `ops/ORG.md` 仮想の部署と社員・決裁ルール / `ops/STRATEGY.md` 事業戦略 / `ops/CONTENT_PLAN.md` 記事企画台帳
 - `site-config.js` 販売URL・LINE・GA4の設定(オーナーが編集) / `shop.js` ボタンの配線と計測
 - `tools/site.py` 全ページのナビ・フッター・CTA・sitemap を一括適用(冪等)。HTMLを足したら必ず実行
