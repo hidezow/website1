@@ -22,7 +22,7 @@
    - `RULES.md` C章(構成・誠実さ・公開前チェック)を守る。体験談は書かない(B-1, B-2)。
    - CONTENT_PLAN で「実体験あり」の行は、スキル `.claude/skills/owner-story-article/SKILL.md` の手順で書く。**公開せず** `claude/` ブランチに置き、オーナーに確認リストとプレビューを送る。
 2. **クリエイティブ部**:記事ごとにアイキャッチを Higgsfield `generate_image`(model `gpt_image_2_6`, 16:9, 文字なし)で1枚生成し、`assets/img/<カテゴリ>-<連番>.jpg`(幅1600px以内, JPEG品質80)で保存する。上限は20クレジット/サイクル(D-3)。
-3. 新記事を `tools/site.py` の `ARTICLES` に追加し、トップ(`index.html`)の新着とカテゴリーページにカードを追加してから `python3 tools/site.py` を実行する。
+3. 本文HTML(article-body の中身)と、タイトル/description の2行のメタファイルを作り、`python3 tools/new_article.py <slug> <本文> <メタ> <商品キー> "<カード説明>"` でページ化する(ARTICLES 登録・トップとカテゴリーのカード追加まで自動)。続けて `python3 tools/site.py` を実行する。
 4. **広報部**:新記事ごとに Instagram/X 用の投稿案(本文・ハッシュタグ)を `ops/sns/YYYY-MM-DD.md` に書く。
 5. **商品開発部**(毎月最終週のみ):翌月の「月刊 販促ネタ帳」の原稿を作る。原稿は有料なのでリポジトリに置かず、オーナーに渡す(B-5)。
 6. **販売部**:ストア訪問・購入の数字があれば、CTA文言や配置の改善案を1つだけ試す(同時に複数変えない)。
@@ -47,3 +47,4 @@
 - 2026-11-27 本番(main)への自動公開に変更
 - 2026-12-01 検証を `tools/verify.py` に機械化(verification-before-completion)
 - 2026-12-01 実体験記事の手順をスキル owner-story-article に分離
+- 2026-12-02 自動ルーティン廃止(F-014)→ 毎週水曜にオーナーの「週次やって」で実行。記事のページ化を tools/new_article.py に
