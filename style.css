@@ -450,4 +450,9 @@ body {
     .product img { max-width: 260px; margin: 0 auto; display: block; }
     .cta-box { flex-direction: column; text-align: center; }
     .article-grid { grid-template-columns: 1fr !important; }
+    .page-wrapper { padding-top: 20px; padding-bottom: 30px; }
+    .article-container { margin: 0 auto 20px; padding: 22px 18px; }
+    .article-header h1 { font-size: 26px; }
+    .article-body h2, .article-section h2 { font-size: 21px; }
+    .tip-box { padding: 18px; }
 }

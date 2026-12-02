@@ -18,6 +18,8 @@ BASE_URL = "https://hidezow.github.io/website1/"
 
 # slug: (カテゴリ, 導線先商品キー)
 ARTICLES = {
+    "article-sales-6": ("sales", "genkaSheet"),
+    "article-marketing-5": ("marketing", "templatePack"),
     "article-sales-1": ("sales", "genkaSheet"),
     "article-sales-2": ("sales", "genkaSheet"),
     "article-sales-3": ("sales", "genkaSheet"),

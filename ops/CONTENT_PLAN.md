@@ -17,8 +17,8 @@
 | 10 | 公開済 | repeat | お見送り 飲食店 | 記憶に残るお見送りのコツ | templatePack | article-repeat-2.html |
 | 11 | 公開済 | repeat | 飲食店 アンケート 項目 | お客様アンケートの活かし方 | templatePack | article-repeat-3.html |
 | 12 | 公開済 | repeat | サンキューレター 飲食店 | サンキューレターの魔法 | templatePack | article-repeat-4.html |
-| 13 | 未着手 | marketing | 口コミ 返信 例文 飲食店 | 悪い口コミへの返信例文と、やってはいけない対応 | templatePack | |
-| 14 | 未着手 | sales | FLコスト 計算 目安 | FLコストとは?計算方法と目安、下げるための手順 | genkaSheet | |
+| 13 | 公開済 | marketing | 口コミ 返信 例文 飲食店 | 悪い口コミへの返信例文と、やってはいけない対応 | templatePack | article-marketing-5.html |
+| 14 | 公開済 | sales | FLコスト 計算 目安 | FLコストとは?計算方法と目安、下げるための手順 | genkaSheet | article-sales-6.html |
 | 15 | 未着手 | repeat | LINE 配信 例文 飲食店 | LINE配信の例文12ヶ月分:季節ごとに何を送るか | templatePack | |
 | 16 | 未着手 | sales | メニュー 価格設定 方法 | 値上げしても客離れしないメニュー価格の決め方 | genkaSheet | |
 | 17 | 未着手 | marketing | Googleビジネスプロフィール 投稿 | Googleビジネスプロフィールの投稿ネタ10選 | templatePack | |
