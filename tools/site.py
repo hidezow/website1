@@ -9,6 +9,7 @@
 新しい記事を追加したら ARTICLES に1行足してから実行する(ops/playbooks/weekly-cycle.md 参照)。
 """
 import html
+import json
 import pathlib
 import re
 import datetime
@@ -169,6 +170,94 @@ def article(slug, text):
     return text
 
 
+# ===== SEO・SNSシェア用(OGP・canonical・構造化データ)=====
+SITE_NAME = "飲食店経営のミカタ"
+DEFAULT_OG_IMAGE = "assets/img/og-default.jpg"
+PAGE_DESC = {
+    "index.html": "焼肉ホルモン店を7年目まで続けてきた店主が運営する、小さな飲食店のための集客・リピート・利益改善のノウハウメディア。すぐ使える販促テンプレートや原価計算シートも販売しています。",
+    "category-sales.html": "客単価・原価率・FLコスト・値上げなど、小さな飲食店が売上と利益を伸ばすための記事一覧です。",
+    "category-marketing.html": "Googleマップ(MEO)・看板・口コミ返信・Instagramなど、小さな飲食店が新規のお客様を呼ぶための記事一覧です。",
+    "tokushoho.html": "飲食店経営のミカタで販売するデジタル商品の、特定商取引法に基づく表記です。",
+    "privacy.html": "飲食店経営のミカタのプライバシーポリシー(アクセス解析・商品の購入・お問い合わせ・アフィリエイトについて)です。",
+    "category-repeat.html": "LINE公式アカウント・お見送り・アンケート・サンキューレターなど、お客様にまた来てもらうための記事一覧です。",
+}
+
+
+def seo_head(name, text):
+    """<head> に OGP・canonical・構造化データを入れる(印の間を毎回作り直すので冪等)。"""
+    if name in PAGE_DESC and '<meta name="description"' not in text:
+        text = text.replace('<meta name="viewport"',
+                            f'<meta name="description" content="{html.escape(PAGE_DESC[name])}">\n    <meta name="viewport"', 1)
+    title_m = re.search(r"<title>(.*?)</title>", text, re.S)
+    desc_m = re.search(r'<meta name="description" content="([^"]*)"', text)
+    if not title_m:
+        return text
+    title = html.unescape(title_m.group(1).strip())
+    desc = html.unescape(desc_m.group(1)) if desc_m else ""
+    url = BASE_URL + ("" if name == "index.html" else name)
+    eye = re.search(r'<img src="([^"]+)" alt="[^"]*" class="article-eyecatch">', text)
+    image = BASE_URL + (eye.group(1) if eye else DEFAULT_OG_IMAGE)
+    is_article = name.startswith("article-")
+    e = lambda v: html.escape(v, quote=True)
+    lines = [
+        f'<link rel="canonical" href="{url}">',
+        f'<meta property="og:site_name" content="{SITE_NAME}">',
+        f'<meta property="og:type" content="{"article" if is_article else "website"}">',
+        f'<meta property="og:title" content="{e(title)}">',
+        f'<meta property="og:description" content="{e(desc)}">',
+        f'<meta property="og:url" content="{url}">',
+        f'<meta property="og:image" content="{image}">',
+        '<meta property="og:locale" content="ja_JP">',
+        '<meta name="twitter:card" content="summary_large_image">',
+    ]
+    if is_article:
+        d = re.search(r"公開日: (\d+)年(\d+)月(\d+)日", text)
+        h1 = re.search(r'<header class="article-header">.*?<h1>(.*?)</h1>', text, re.S)
+        data = {
+            "@context": "https://schema.org", "@type": "Article",
+            "headline": html.unescape(h1.group(1).strip()) if h1 else title,
+            "description": desc, "image": [image], "mainEntityOfPage": url,
+            "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+            "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+        }
+        if d:
+            data["datePublished"] = f"{int(d.group(1)):04d}-{int(d.group(2)):02d}-{int(d.group(3)):02d}"
+        lines.append('<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>")
+    block = "<!-- seo:start -->\n    " + "\n    ".join(lines) + "\n    <!-- seo:end -->"
+    if "<!-- seo:start -->" in text:
+        text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", lambda m: block, text, count=1, flags=re.S)
+    else:
+        text = text.replace("</head>", "    " + block + "\n</head>", 1)
+    return text
+
+
+def related_block(slug, pages):
+    """同じカテゴリーの記事2本+店主の実体験記事(または別カテゴリー1本)への「あわせて読みたい」。"""
+    cat = ARTICLES[slug][0]
+    num = lambda s: int(s.rsplit("-", 1)[1])
+    same = sorted([s for s in ARTICLES if ARTICLES[s][0] == cat and s != slug and s in pages], key=num, reverse=True)[:2]
+    others = [s for s in pages if re.search(r'class="article-meta">[^<]*店主の実体験', pages[s]) and s != slug and s not in same]
+    if not others:
+        others = sorted([s for s in ARTICLES if ARTICLES[s][0] != cat and s in pages], key=num, reverse=True)
+    picks = same + others[:1]
+    items = []
+    for s in picks:
+        h1 = re.search(r'<header class="article-header">.*?<h1>(.*?)</h1>', pages[s], re.S)
+        items.append(f'<li><a href="{s}.html">{h1.group(1).strip() if h1 else s}</a></li>')
+    return ('<!-- related:start -->\n                    <div class="related-box">\n'
+            '                        <p class="related-title">あわせて読みたい</p>\n                        <ul>\n                            '
+            + "\n                            ".join(items) +
+            '\n                        </ul>\n                    </div>\n                    <!-- related:end -->')
+
+
+def add_related(slug, text, pages):
+    block = related_block(slug, pages)
+    if "<!-- related:start -->" in text:
+        return re.sub(r"<!-- related:start -->.*?<!-- related:end -->", lambda m: block, text, count=1, flags=re.S)
+    # 商品CTAの直前に入れる
+    return text.replace('<aside class="cta-box">', block + '\n                    <aside class="cta-box">', 1)
+
+
 def sitemap():
     today = datetime.date.today().isoformat()
     pages = sorted(p.name for p in ROOT.glob("*.html")
@@ -181,6 +270,7 @@ def sitemap():
 
 
 def main():
+    pages = {p.stem: p.read_text(encoding="utf-8") for p in ROOT.glob("article-*.html")}
     for path in sorted(ROOT.glob("*.html")):
         text = path.read_text(encoding="utf-8")
         orig = text
@@ -188,6 +278,8 @@ def main():
         text = card_images(text)
         if path.stem in ARTICLES:
             text = article(path.stem, text)
+            text = add_related(path.stem, text, pages)
+        text = seo_head(path.name, text)
         if text != orig:
             path.write_text(text, encoding="utf-8")
             print("updated", path.name)

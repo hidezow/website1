@@ -456,3 +456,10 @@ body {
     .article-body h2, .article-section h2 { font-size: 21px; }
     .tip-box { padding: 18px; }
 }
+
+/* あわせて読みたい */
+.related-box { background: #fdfaf7; border: 1px solid #e6d8c8; border-radius: 10px; padding: 18px 22px; margin: 36px 0 10px; }
+.related-box .related-title { font-weight: 700; margin: 0 0 8px; color: var(--primary-color); }
+.related-box ul { margin: 0; padding-left: 1.2em; }
+.related-box li { margin: 6px 0; }
+.related-box a { color: var(--text-color); font-weight: 700; }
