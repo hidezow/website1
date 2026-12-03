@@ -15,15 +15,16 @@ AIでは代行できない作業です(アカウント作成・本人情報・�
 
 ## 2. サイトの設定ファイルにURLを入れる
 `site-config.js` を開き、空欄 `''` に各URLを貼るだけです。空欄のボタンは「準備中」表示のまま押せないので、途中まででも安全です。
-- [ ] `templatePack.url` / `genkaSheet.url` / `starterSet.url` / `membership.url`
+- [x] `templatePack.url`(2026-12-03)
+- [ ] `genkaSheet.url` / `starterSet.url` / `membership.url`
 - [ ] `lineUrl`(LINE公式アカウントの友だち追加URL)
 - [ ] `contactUrl`(Googleフォームなどのお問い合わせURL)
 - [ ] `ga4Id`(Google アナリティクス4 の測定ID。これがないと PDCA の数字が取れません)
 
 ## 3. 表記を埋める
-- [ ] `tokushoho.html` の【要記入】(販売事業者名・連絡先など)
-- [ ] プロフィール欄の `[あなたの名前]`(全ページ共通。AIに名前を伝えれば一括で置き換えます)
-- [ ] 既存記事の体験談(「私が担当した〜」)が実体験かどうかをAIに伝える(FAILURES F-002)
+- [x] `tokushoho.html` の【要記入】(販売事業者名・連絡先など)(2026-12-03)
+- [x] プロフィール欄の `[あなたの名前]`(山崎秀樹(飯テロAI)・2026-12-03)(全ページ共通。AIに名前を伝えれば一括で置き換えます)
+- [x] 既存記事の体験談(「私が担当した〜」)が実体験かどうかをAIに伝える(FAILURES F-002)
 
 ## 4. 検索エンジンに登録
 - [ ] Google Search Console にサイトを登録し、`sitemap.xml` を送信
