@@ -16,7 +16,8 @@ AIでは代行できない作業です(アカウント作成・本人情報・�
 ## 2. サイトの設定ファイルにURLを入れる
 `site-config.js` を開き、空欄 `''` に各URLを貼るだけです。空欄のボタンは「準備中」表示のまま押せないので、途中まででも安全です。
 - [x] `templatePack.url`(2026-12-03)
-- [ ] `genkaSheet.url` / `starterSet.url` / `membership.url`
+- [x] `genkaSheet.url`(2026-12-03)
+- [ ] `starterSet.url` / `membership.url`
 - [ ] `lineUrl`(LINE公式アカウントの友だち追加URL)
 - [ ] `contactUrl`(Googleフォームなどのお問い合わせURL)
 - [ ] `ga4Id`(Google アナリティクス4 の測定ID。これがないと PDCA の数字が取れません)
