@@ -20,7 +20,7 @@
 | 13 | 公開済 | marketing | 口コミ 返信 例文 飲食店 | 悪い口コミへの返信例文と、やってはいけない対応 | templatePack | article-marketing-5.html |
 | 14 | 公開済 | sales | FLコスト 計算 目安 | FLコストとは?計算方法と目安、下げるための手順 | genkaSheet | article-sales-6.html |
 | 15 | 未着手 | repeat | LINE 配信 例文 飲食店 | LINE配信の例文12ヶ月分:季節ごとに何を送るか | templatePack | |
-| 16 | 未着手 | sales | メニュー 価格設定 方法 | 値上げしても客離れしないメニュー価格の決め方 | genkaSheet | |
+| 16 | 公開済 | sales | メニュー 価格設定 方法 | 値上げしても客離れしないメニュー価格の決め方 | genkaSheet | article-sales-7.html |
 | 17 | 未着手 | marketing | Googleビジネスプロフィール 投稿 | Googleビジネスプロフィールの投稿ネタ10選 | templatePack | |
 | 18 | 未着手 | sales | メニュー分析 ABC分析 | メニューのABC分析のやり方:残す・変える・やめる | genkaSheet | |
 | 19 | 未着手 | marketing | 飲食店 チラシ 反応 | 反応が取れる飲食店チラシの作り方 | templatePack | |
@@ -29,7 +29,7 @@
 | 22 | 未着手 | marketing | 新メニュー 告知 方法 | 新メニューを確実に知ってもらう告知の手順 | templatePack | |
 | 23 | 未着手 | repeat | 誕生日 特典 飲食店 | 誕生日特典は本当にリピートにつながる? | templatePack | |
 | 24 | 未着手 | sales | 人件費率 飲食店 目安 | 飲食店の人件費率の目安とシフトの組み方 | genkaSheet | |
-| 25 | 未着手 | marketing | 飲食店 年末年始 集客 | 年末年始の営業告知と集客の準備リスト | templatePack | |
+| 25 | 公開済 | marketing | 飲食店 年末年始 集客 | 年末年始の営業告知と集客の準備リスト | templatePack | article-marketing-6.html |
 | 26 | 未着手 | sales | 棚卸し やり方 飲食店 | 月末の棚卸しを30分で終わらせる方法 | genkaSheet | |
 | 27 | 未着手 | sales | 焼肉店 原価率 | 焼肉店の原価率はなぜ高い?肉の歩留まりと売価の決め方 | genkaSheet | |
 | 28 | 未着手 | sales | ホルモン 仕入れ 鮮度 管理 | ホルモンの仕入れと鮮度管理:ロスを出さない発注のコツ | genkaSheet | |
