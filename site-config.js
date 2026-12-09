@@ -15,5 +15,5 @@ window.SITE_CONFIG = {
   // お問い合わせフォームのURL(Googleフォーム等)
   contactUrl: '',
   // Google Analytics 4 の測定ID(例: G-XXXXXXX)。空なら計測しません。
-  ga4Id: ''
+  ga4Id: 'G-WJGSNS6MZX'
 };

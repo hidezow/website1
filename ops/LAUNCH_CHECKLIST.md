@@ -21,7 +21,7 @@ AIでは代行できない作業です(アカウント作成・本人情報・�
 - [ ] `membership.url`
 - [ ] `lineUrl`(LINE公式アカウントの友だち追加URL)
 - [ ] `contactUrl`(Googleフォームなどのお問い合わせURL)
-- [ ] `ga4Id`(Google アナリティクス4 の測定ID。これがないと PDCA の数字が取れません)
+- [x] `ga4Id`(G-WJGSNS6MZX・2026-12-09)
 
 ## 3. 表記を埋める
 - [x] `tokushoho.html` の【要記入】(販売事業者名・連絡先など)(2026-12-03)
