@@ -21,8 +21,8 @@
 | 14 | 公開済 | sales | FLコスト 計算 目安 | FLコストとは?計算方法と目安、下げるための手順 | genkaSheet | article-sales-6.html |
 | 15 | 未着手 | repeat | LINE 配信 例文 飲食店 | LINE配信の例文12ヶ月分:季節ごとに何を送るか | templatePack | |
 | 16 | 公開済 | sales | メニュー 価格設定 方法 | 値上げしても客離れしないメニュー価格の決め方 | genkaSheet | article-sales-7.html |
-| 17 | 未着手 | marketing | Googleビジネスプロフィール 投稿 | Googleビジネスプロフィールの投稿ネタ10選 | templatePack | |
-| 18 | 未着手 | sales | メニュー分析 ABC分析 | メニューのABC分析のやり方:残す・変える・やめる | genkaSheet | |
+| 17 | 公開済 | marketing | Googleビジネスプロフィール 投稿 | Googleビジネスプロフィールの投稿ネタ10選 | templatePack | article-marketing-7.html |
+| 18 | 公開済 | sales | メニュー分析 ABC分析 | メニューのABC分析のやり方:残す・変える・やめる | genkaSheet | article-sales-8.html |
 | 19 | 未着手 | marketing | 飲食店 チラシ 反応 | 反応が取れる飲食店チラシの作り方 | templatePack | |
 | 20 | 未着手 | repeat | 常連 作り方 飲食店 | 常連さんが自然に増えるお店の仕組み | templatePack | |
 | 21 | 未着手 | sales | 原価率 30% 計算 | 原価率30%の計算方法と、売価の逆算 | genkaSheet | |
